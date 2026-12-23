@@ -1,0 +1,15 @@
+
+# Maven build output
+target/
+
+# Eclipse generated files
+bin/
+.settings/
+.classpath
+.project
+
+# TestNG generated reports
+test-output/
+
+# Logs
+*.log

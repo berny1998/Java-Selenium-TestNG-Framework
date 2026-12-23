@@ -1,0 +1,22 @@
+<suite name="Automation Suite"
+       parallel="classes"
+       thread-count="2">
+
+    <test name="Smoke Test">
+
+        <parameter name="browser" value="chrome"/>
+        <parameter name="environment" value="QA"/>
+
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="Selenium_4.TestNGConfigDemo"/>
+        </classes>
+
+    </test>
+
+</suite>
