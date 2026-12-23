@@ -23,3 +23,14 @@ jobs:
 
       - name: Run Selenium TestNG tests
         run: mvn clean test
+        
+      - name: Display TestNG failure report
+        if: always()
+        run: |
+          echo "===== TestNG Failure Report ====="
+          if compgen -G "target/surefire-reports/*.txt" > /dev/null; then
+            cat target/surefire-reports/*.txt
+          else
+            echo "No TestNG report found."
+          fi
+
